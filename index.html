@@ -11,6 +11,20 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+			/* Viktiga datum 2027 */
+			.dates { display: flex; flex-direction: column; margin: 0 0 2em 0; }
+			.date-row { display: flex; align-items: stretch; background: #ffffff; border-radius: 5px; overflow: hidden; margin-bottom: 1em; }
+			.date-row .info { flex: 1; padding: 1.25em 1.75em; }
+			.date-row .info h3 { color: #111111; font-size: 1.1em; margin: 0 0 0.3em 0; }
+			.date-row .info p { color: #333333; margin: 0; }
+			.date-row .when { background: #eeeeee; color: #111111; display: flex; flex-direction: column; justify-content: center; align-items: center; min-width: 9em; padding: 0.75em 1em; font-family: Raleway, Helvetica, sans-serif; font-weight: 700; font-size: 1.3em; line-height: 1.5; text-align: center; }
+			@media screen and (max-width: 480px) {
+				.date-row { flex-direction: column; }
+				.date-row .when { flex-direction: row; justify-content: flex-start; min-width: 0; padding: 0.5em 1.75em; font-size: 1.1em; }
+				.date-row .when span + span:before { content: "\00b7"; margin: 0 0.5em; }
+			}
+		</style>
 	</head>
 	<body class="is-preload">
 
@@ -30,8 +44,11 @@
 						<div class="inner">
 							<h2>Meny</h2>
 							<ul class="links">
-								<li><a href="bioteknik.html">Bioteknik</a></li>
-								<li><a href="teknisk-kemi.html">Tekniskkemi</a></li>
+								<li><a href="index.html">Hem</a></li>
+								<li><a href="generic.html">Generisk</a></li>
+								<li><a href="elements.html">Element</a></li>
+								<li><a href="#">Logga in</a></li>
+								<li><a href="#">Registrera dig</a></li>
 							</ul>
 							<a href="#" class="close">Stäng</a>
 						</div>
@@ -43,6 +60,41 @@
 
 							<h2>Bioteknik och Teknisk Kemi Chalmers</h2>
 							<p>Utbildning där kemi, biologi och teknik möts för att lösa morgondagens utmaningar</p>
+						</div>
+					</section>
+
+				<!-- Viktiga datum 2027 -->
+					<section id="datum" class="wrapper alt style2">
+						<div class="inner">
+							<h2 class="major">Besök Chalmers – viktiga datum 2027</h2>
+							<p>Bioteknik &amp; Teknisk Kemi: träffa studenter och lärare och se hur det är att studera hos oss.</p>
+							<div class="dates">
+								<div class="date-row">
+									<div class="info">
+										<h3>Skugga student</h3>
+										<p>Spendera en dag som Chalmersstudent</p>
+									</div>
+									<div class="when"><span>v.6</span><span>v.8</span></div>
+								</div>
+								<div class="date-row">
+									<div class="info">
+										<h3>Chalmersdagen</h3>
+										<p>Kom till Chalmers på öppet hus</p>
+									</div>
+									<div class="when"><span>3/3</span></div>
+								</div>
+								<div class="date-row">
+									<div class="info">
+										<h3>Besökskvällar</h3>
+										<p>Besök oss kvällstid, fysiskt eller digitalt</p>
+									</div>
+									<div class="when"><span>31/3</span><span>6/4</span></div>
+								</div>
+							</div>
+							<ul class="actions">
+								<li><a href="https://linktr.ee/kb.rekryt" class="button primary icon solid fa-external-link-alt" target="_blank" rel="noopener">Mer info och anmälan</a></li>
+								<li><a href="assets/Besok_oss_2027_poster.pdf" class="button icon solid fa-download" target="_blank" rel="noopener">Ladda ner affisch (PDF)</a></li>
+							</ul>
 						</div>
 					</section>
 
