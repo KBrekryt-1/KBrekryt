@@ -3600,6 +3600,35 @@ input, select, textarea {
 	   marked "bg.jpg") set a default picture. The page-specific rules above win over them,
 	   so you only need to edit the three "CHANGE THIS" lines above. */
 
+/* NOTE: on screens narrower than 1280px the template's own rules (further down,
+	   marked "bg.jpg") set a default picture. The page-specific rules above win over them,
+	   so you only need to edit the three "CHANGE THIS" lines above. */
+ 
+	/* =================================================================
+	   STRAIGHT HERO EDGE  <-- CHANGE THIS to remove the slanted colour
+	   -----------------------------------------------------------------
+	   Right now the section under each hero picture has a diagonal
+	   (slanted) solid-colour edge. To get a straight edge instead:
+	   delete the two lines that contain only the start and end of a
+	   comment (the line "START" and the line "END" below). The rules
+	   between them then become active.
+ 
+	   #datum = first section on the homepage
+	   #om    = first section on Bioteknik and Teknisk kemi
+	   ================================================================= */
+
+	body.page-home #banner,
+	body.page-bioteknik #wrapper > header,
+	body.page-teknisk-kemi #wrapper > header {
+		margin-bottom: 0;
+	}
+	#datum:before, #om:before {
+		display: none;
+	}
+	#datum, #om {
+		margin-top: 0;
+	}
+
 /* Wrapper */
 
 	#wrapper > header {
